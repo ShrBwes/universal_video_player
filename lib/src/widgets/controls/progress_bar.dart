@@ -129,12 +129,12 @@ class _ProgressBarPainter extends CustomPainter {
       ..strokeCap = StrokeCap.round;
 
     // Background track
-    paint.color = secondaryColor.withOpacity(0.24);
+    paint.color = secondaryColor.withValues(alpha: 0.24);
     paint.strokeWidth = size.height;
     canvas.drawLine(Offset(0, y), Offset(size.width, y), paint);
 
     // Buffered track
-    paint.color = secondaryColor.withOpacity(0.5);
+    paint.color = secondaryColor.withValues(alpha: 0.5);
     canvas.drawLine(Offset(0, y), Offset(size.width * buffered, y), paint);
 
     // Active progress track
@@ -145,7 +145,7 @@ class _ProgressBarPainter extends CustomPainter {
     final thumbX = size.width * progress;
     if (isDragging) {
       final glowPaint = Paint()
-        ..color = primaryColor.withOpacity(0.3)
+        ..color = primaryColor.withValues(alpha: 0.3)
         ..isAntiAlias = true;
       canvas.drawCircle(Offset(thumbX, y), size.height * 2.5, glowPaint);
     }
