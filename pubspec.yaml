@@ -2,6 +2,7 @@ name: universal_video_player
 description: A feature-rich, customizable video player for Flutter supporting YouTube playback, local assets, and network video streaming under a unified controller API.
 version: 0.0.1
 homepage: https://biweshstha.com.np
+repository: https://github.com/ShrBwes/universal_video_player
 
 environment:
   sdk: ^3.12.2
