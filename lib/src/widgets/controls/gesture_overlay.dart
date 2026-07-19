@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import '../../controller/universal_video_player_controller.dart';
-import '../../theme/universal_video_player_theme.dart';
+import '../../controller/unified_video_player_controller.dart';
+import '../../theme/unified_video_player_theme.dart';
 import '../../models/video_player_value.dart';
 
 /// A transparent gesture-capture overlay that sits ABOVE the video surface but

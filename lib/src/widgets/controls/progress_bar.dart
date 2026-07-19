@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../controller/universal_video_player_controller.dart';
-import '../../theme/universal_video_player_theme.dart';
+import '../../controller/unified_video_player_controller.dart';
+import '../../theme/unified_video_player_theme.dart';
 
 /// A custom, highly responsive progress bar painter that renders
 /// background, buffered ranges, active progress, and a pulsing thumb.

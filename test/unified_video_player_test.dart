@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:universal_video_player/universal_video_player.dart';
+import 'package:unified_video_player/unified_video_player.dart';
 
 void main() {
   group('YouTube URL Parser Tests', () {

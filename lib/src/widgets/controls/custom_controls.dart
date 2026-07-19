@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'dart:ui';
-import '../../controller/universal_video_player_controller.dart';
-import '../../theme/universal_video_player_theme.dart';
+import '../../controller/unified_video_player_controller.dart';
+import '../../theme/unified_video_player_theme.dart';
 import 'progress_bar.dart';
 
 /// Floating overlay containing the play/pause buttons, timers, progress bar,

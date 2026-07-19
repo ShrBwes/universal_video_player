@@ -28,17 +28,17 @@ A premium, highly customizable, and unified video player package for Flutter. It
 
 ## Installation
 
-Add `universal_video_player` to your `pubspec.yaml` dependencies:
+Add `unified_video_player` to your `pubspec.yaml` dependencies:
 
 ```yaml
 dependencies:
-  universal_video_player: ^0.0.1
+  unified_video_player: ^0.0.1
 ```
 
-or run `flutter pub add universal_video_player`. A single import exposes every controller, model, theme, and widget:
+or run `flutter pub add unified_video_player`. A single import exposes every controller, model, theme, and widget:
 
 ```dart
-import 'package:universal_video_player/universal_video_player.dart';
+import 'package:unified_video_player/unified_video_player.dart';
 ```
 
 ---
@@ -49,7 +49,7 @@ Initialize and play any video in a few lines of code:
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:universal_video_player/universal_video_player.dart';
+import 'package:unified_video_player/unified_video_player.dart';
 
 Widget build(BuildContext context) {
   return UniversalVideoPlayer(
@@ -86,7 +86,7 @@ Here is a basic example showing how to initialize the player with different sour
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:universal_video_player/universal_video_player.dart';
+import 'package:unified_video_player/unified_video_player.dart';
 
 class VideoPlayerScreen extends StatefulWidget {
   const VideoPlayerScreen({super.key});
